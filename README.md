@@ -2,7 +2,7 @@
 
 A Rock Paper Scissors game in Python with two ways to play: a terminal (CLI) version and a styled web app built with **Streamlit**. Both share the same game logic.
 
-**🔗 Live Demo:** [YOUR-STREAMLIT-APP-LINK](https://your-app-name.streamlit.app)
+**🔗 Live Demo:** https://rock-paper-sciapprs-znmme2gnz6kaf82iwxmqc5.streamlit.app/
 
 ![Home screen](screenshots/home.png)
 
@@ -37,7 +37,6 @@ rock-paper-scissors/
 ├── requirements.txt   # Dependencies
 ├── screenshots/       # README images
 ├── .gitignore
-├── LICENSE
 └── README.md
 ```
 
@@ -52,7 +51,7 @@ rock-paper-scissors/
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/YOUR-USERNAME/rock-paper-scissors.git
+git clone https://github.com/annasansari634-star/rock-paper-scissors.git
 cd rock-paper-scissors
 
 # 2. (Optional) Create a virtual environment
@@ -110,14 +109,10 @@ Same move on both sides is a draw.
 - [ ] Unit tests for `get_winner` using `pytest`
 - [ ] Save high scores to a file
 
-## License
-
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
-
 ## Author
 
-**ANNAS ANSARI**
+**Annas Ansari**  
 BSc AI student, SIWS College, Mumbai
 
-- GitHub: [annasansari634-star](https://github.com/annasansari634-star)
+- GitHub: [@annasansari634-star](https://github.com/annasansari634-star)
 - LinkedIn: [linkedin.com/in/ansari-annas-47a623448](https://www.linkedin.com/in/ansari-annas-47a623448/)
